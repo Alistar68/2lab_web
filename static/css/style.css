@@ -1,0 +1,366 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #faf8f4;
+  color: #1a1a1a;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Шапка */
+.site-header {
+  border-bottom: 1px solid #e0d8c9;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #8b6f47;
+}
+
+.nav a {
+  font-size: 15px;
+  color: #6b6b6b;
+}
+
+.nav a:hover {
+  color: #1a1a1a;
+}
+
+/* Каталог */
+.catalog {
+  padding: 60px 0 80px;
+}
+
+.catalog-head {
+  margin-bottom: 48px;
+  max-width: 640px;
+}
+
+.catalog-head h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.catalog-head p {
+  color: #6b6b6b;
+  font-size: 17px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 40px 32px;
+}
+
+.card-image {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #f2ede4;
+  border: 1px solid #e0d8c9;
+  margin-bottom: 16px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-title {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.card-meta {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.card:hover .card-title {
+  color: #8b6f47;
+}
+
+/* Страница картины */
+.painting {
+  padding: 60px 0 100px;
+}
+
+.painting-back {
+  display: inline-block;
+  font-size: 14px;
+  color: #6b6b6b;
+  margin-bottom: 40px;
+}
+
+.painting-back:hover {
+  color: #1a1a1a;
+}
+
+.painting-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.painting-figure {
+  background: #f2ede4;
+  border: 1px solid #e0d8c9;
+  padding: 20px;
+}
+
+.painting-figure img {
+  width: 100%;
+}
+
+.painting-figure figcaption {
+  font-size: 13px;
+  color: #6b6b6b;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.painting-info h1 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.painting-author {
+  font-size: 17px;
+  color: #6b6b6b;
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #e0d8c9;
+}
+
+.painting-facts {
+  list-style: none;
+  margin-bottom: 32px;
+}
+
+.painting-facts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0d8c9;
+  font-size: 15px;
+}
+
+.painting-facts .label {
+  color: #6b6b6b;
+}
+
+.painting-description p + p {
+  margin-top: 16px;
+}
+
+/* Футер */
+.site-footer {
+  border-top: 1px solid #e0d8c9;
+  padding: 40px 0;
+  margin-top: 40px;
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+/* Адаптив */
+@media (max-width: 800px) {
+  .painting-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .catalog {
+    padding: 40px 0 60px;
+  }
+
+  .catalog-head h1 {
+    font-size: 32px;
+  }
+
+  .painting-info h1 {
+    font-size: 28px;
+  }
+}
+
+/* Форма поиска */
+.search-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 40px;
+  max-width: 520px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #e0d8c9;
+  background: #fff;
+  color: #1a1a1a;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #8b6f47;
+}
+
+.search-form button {
+  padding: 12px 24px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background: #8b6f47;
+}
+
+.search-reset {
+  padding: 12px 0;
+  font-size: 14px;
+  color: #6b6b6b;
+  align-self: center;
+}
+
+.search-reset:hover {
+  color: #1a1a1a;
+}
+
+/* Тёмная тема */
+.theme-dark {
+  background: #1a1a1a;
+  color: #f0ebe1;
+}
+
+.theme-dark .site-header,
+.theme-dark .site-footer,
+.theme-dark .card-image,
+.theme-dark .painting-figure,
+.theme-dark .painting-facts li,
+.theme-dark .painting-author {
+  border-color: #333;
+}
+
+.theme-dark .card-image,
+.theme-dark .painting-figure {
+  background: #242424;
+}
+
+.theme-dark .nav a,
+.theme-dark .card-meta,
+.theme-dark .catalog-head p,
+.theme-dark .painting-author,
+.theme-dark .painting-back,
+.theme-dark .painting-facts .label,
+.theme-dark .site-footer .container,
+.theme-dark .search-reset {
+  color: #a0a0a0;
+}
+
+.theme-dark .nav a:hover,
+.theme-dark .painting-back:hover,
+.theme-dark .search-reset:hover {
+  color: #f0ebe1;
+}
+
+.theme-dark .search-input {
+  background: #242424;
+  border-color: #333;
+  color: #f0ebe1;
+}
+
+.theme-dark .search-form button {
+  background: #f0ebe1;
+  color: #1a1a1a;
+}
+
+.theme-dark .search-form button:hover {
+  background: #8b6f47;
+  color: #fff;
+}
+
+/* Кнопка переключения темы */
+.theme-toggle {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.theme-toggle:hover {
+  color: #1a1a1a;
+}
+
+.theme-dark .theme-toggle:hover {
+  color: #f0ebe1;
+}
+
+/* Блок недавно просмотренных */
+.recent {
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 1px solid #e0d8c9;
+}
+
+.theme-dark .recent {
+  border-color: #333;
+}
+
+.recent h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: normal;
+  margin-bottom: 32px;
+}
